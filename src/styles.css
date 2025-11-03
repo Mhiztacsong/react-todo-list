@@ -1,0 +1,136 @@
+/* ==== Global Styles ==== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #0d1117;
+  color: #f0f6fc;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 60px;
+}
+
+/* ==== Container ==== */
+.new-item-form {
+  background-color: #161b22;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  width: 340px;
+  margin-bottom: 30px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.new-item-form:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(56, 139, 253, 0.2);
+}
+
+/* ==== Form Row ==== */
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-weight: 600;
+  color: #c9d1d9;
+}
+
+input[type="text"] {
+  background-color: #0d1117;
+  color: #f0f6fc;
+  border: 1px solid #30363d;
+  padding: 10px;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #58a6ff;
+  box-shadow: 0 0 5px #58a6ff;
+}
+
+/* ==== Buttons ==== */
+.btn {
+  margin-top: 15px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #238636, #2ea043);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #2ea043, #3fb950);
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #da3633, #f85149);
+  margin-left: 10px;
+}
+
+.btn-danger:hover {
+  background: linear-gradient(135deg, #f85149, #ff6a66);
+  transform: translateY(-2px);
+}
+
+/* ==== Header ==== */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  color: #58a6ff;
+}
+
+/* ==== Todo List ==== */
+.list {
+  list-style: none;
+  background-color: #161b22;
+  border-radius: 12px;
+  padding: 20px;
+  width: 340px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  transition: background 0.3s ease;
+}
+
+.list li:hover {
+  background-color: #21262d;
+}
+
+.list input[type="checkbox"] {
+  accent-color: #58a6ff;
+  transform: scale(1.2);
+  margin-right: 8px;
+}
+
+.list label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-grow: 1;
+}
